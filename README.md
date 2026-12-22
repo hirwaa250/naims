@@ -4,7 +4,7 @@ A web application for a network team to manage its device inventory, IP addresse
 
 Built during my industrial attachment at CODEPULSE Africa Ltd (Core Applications and Network Department), September - December 2026.
 
-**Live site:** https://hirwaa250.github.io/naims/
+**Live site:** https://superb-choux-4dd3e4.netlify.app
 
 ## Modules
 
@@ -18,7 +18,7 @@ Built during my industrial attachment at CODEPULSE Africa Ltd (Core Applications
 
 ## Technology
 
-HTML, CSS, JavaScript, Bootstrap 5, Bootstrap Icons and Chart.js. It is a single-page application: data is kept in the browser's local storage, so the system runs without a server and can be hosted on any static host (GitHub Pages).
+HTML, CSS, JavaScript, Bootstrap 5, Bootstrap Icons and Chart.js. It is a single-page application: data is kept in the browser's local storage, so the system runs without a server and can be hosted on any static host (it is deployed on Netlify).
 
 ## Run locally
 
